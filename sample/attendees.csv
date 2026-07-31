@@ -1,0 +1,6 @@
+guest_id,name,first_name,last_name,email,phone_number,created_at,approval_status,checked_in_at,utm_source,qr_code_url,amount,amount_tax,amount_discount,currency,coupon_code,eth_address,solana_address,survey_response_rating,survey_response_feedback,ticket_type_id,ticket_name,"What is your Linkedin profile?","How did you hear about this event?"
+g_001,Alex Rivera,Alex,Rivera,alex.rivera@example.com,+1-555-0101,2026-06-01T10:00:00Z,approved,,meetup,https://lu.ma/check-in/ignore1,,,,,,,,,,,,,,General Admission,https://linkedin.com/in/alexrivera,Meetup
+g_002,Jordan Lee,Jordan,Lee,jordan.lee@example.com,+1-555-0102,2026-06-01T11:00:00Z,approved,,twitter,https://lu.ma/check-in/ignore2,,,,,,,,,,,,,,General Admission,https://linkedin.com/in/jordanlee,Twitter
+g_003,Sam Patel,Sam,Patel,sam.patel@example.com,+1-555-0103,2026-06-02T09:30:00Z,approved,,,https://lu.ma/check-in/ignore3,,,,,,,,,,,,,,VIP,,Friend
+g_004,Casey Ng,Casey,Ng,casey.ng@example.com,+1-555-0104,2026-06-02T12:00:00Z,approved,,,https://lu.ma/check-in/ignore4,,,,,,,,,,,,,,General Admission,,Discord
+g_005,Riley Brooks,Riley,Brooks,riley.brooks@example.com,+1-555-0105,2026-06-03T08:15:00Z,approved,,,https://lu.ma/check-in/ignore5,,,,,,,,,,,,,,General Admission,https://linkedin.com/in/rileybrooks,Newsletter

@@ -1,0 +1,213 @@
+:root {
+  --cn-bg-deep: #0b0c10;
+  --cn-bg-elevated: #14161d;
+  --cn-surface: rgba(255, 255, 255, 0.04);
+  --cn-border: rgba(255, 255, 255, 0.08);
+  --cn-text: #f4f5f7;
+  --cn-muted: #9aa3b2;
+  --cn-purple: #8b5cf6;
+  --cn-teal: #2dd4bf;
+  --cn-gradient: linear-gradient(120deg, #8b5cf6 0%, #6366f1 45%, #2dd4bf 100%);
+  --cn-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+  --cn-radius: 1rem;
+  --cn-font: 'DM Sans', system-ui, sans-serif;
+  --cn-display: 'Syne', 'DM Sans', sans-serif;
+  --cn-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+[data-bs-theme='light'] {
+  --cn-bg-deep: #f3f5f8;
+  --cn-bg-elevated: #ffffff;
+  --cn-surface: rgba(15, 23, 42, 0.03);
+  --cn-border: rgba(15, 23, 42, 0.1);
+  --cn-text: #0f172a;
+  --cn-muted: #64748b;
+  --cn-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--cn-font);
+  color: var(--cn-text);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(139, 92, 246, 0.22), transparent 55%),
+    radial-gradient(900px 500px at 90% 0%, rgba(45, 212, 191, 0.16), transparent 50%),
+    var(--cn-bg-deep);
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+}
+
+.cn-gradient-text {
+  background: var(--cn-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cn-brand {
+  font-family: var(--cn-display);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.cn-card {
+  background: var(--cn-bg-elevated);
+  border: 1px solid var(--cn-border);
+  border-radius: var(--cn-radius);
+  box-shadow: var(--cn-shadow);
+}
+
+.cn-btn-gradient {
+  background: var(--cn-gradient);
+  border: none;
+  color: #0b0c10;
+  font-weight: 600;
+}
+
+.cn-btn-gradient:hover,
+.cn-btn-gradient:focus {
+  filter: brightness(1.05);
+  color: #0b0c10;
+}
+
+.cn-mono {
+  font-family: var(--cn-mono);
+  letter-spacing: 0.02em;
+}
+
+.cn-navbar {
+  backdrop-filter: blur(14px);
+  background: color-mix(in srgb, var(--cn-bg-deep) 82%, transparent);
+  border-bottom: 1px solid var(--cn-border);
+}
+
+.cn-hero {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cn-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, transparent 40%, var(--cn-bg-deep) 100%),
+    radial-gradient(ellipse at 70% 40%, rgba(99, 102, 241, 0.18), transparent 55%);
+  pointer-events: none;
+}
+
+.cn-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  animation: cn-fade-up 0.7s ease both;
+}
+
+.cn-hero h1 {
+  font-family: var(--cn-display);
+  font-weight: 800;
+  font-size: clamp(2.6rem, 7vw, 4.4rem);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+
+.cn-hero p {
+  color: var(--cn-muted);
+  font-size: 1.15rem;
+  max-width: 34rem;
+}
+
+.cn-page {
+  padding: 2rem 0 4rem;
+  animation: cn-fade-up 0.45s ease both;
+}
+
+.cn-stat {
+  padding: 1.25rem 1.35rem;
+}
+
+.cn-stat .label {
+  color: var(--cn-muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.35rem;
+}
+
+.cn-stat .value {
+  font-family: var(--cn-display);
+  font-size: 1.85rem;
+  font-weight: 700;
+}
+
+.cn-qr-wrap {
+  display: inline-flex;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.cn-table-wrap {
+  overflow-x: auto;
+}
+
+.cn-table-wrap table {
+  margin-bottom: 0;
+}
+
+.cn-preview {
+  max-height: 280px;
+  overflow: auto;
+  font-size: 0.85rem;
+}
+
+@keyframes cn-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cn-soft-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(139, 92, 246, 0);
+  }
+}
+
+.cn-cta-pulse {
+  animation: cn-soft-pulse 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
